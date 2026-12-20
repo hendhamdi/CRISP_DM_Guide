@@ -1,12 +1,15 @@
+
 # Phase 1: Business Understanding
 
 **Goal:** Understand the need, define the project objectives, and agree on what success means.
 
-## In simple words
+![Business Understanding - CRISP-DM Phase 1](../assets/images/business-understanding.png)
+
+## In Simple Words
 
 Before choosing data or tools, make sure you understand the problem you are trying to solve. A technically impressive result is not useful if it does not address the real need.
 
-## What to do
+## What to Do
 
 - Understand the context and the problem or opportunity.
 - Identify stakeholders, intended users, and decision-makers.
@@ -15,7 +18,7 @@ Before choosing data or tools, make sure you understand the problem you are tryi
 - Define project scope, deliverables, assumptions, constraints, and risks.
 - Create an initial project plan.
 
-## Questions to ask
+## Questions to Ask
 
 - What need or decision should this project support?
 - Who will use the result?
@@ -23,17 +26,17 @@ Before choosing data or tools, make sure you understand the problem you are tryi
 - What data, skills, time, and tools are available?
 - What is outside the scope?
 
-## Examples across project types
+## Examples Across Project Types
 
-- **Data analysis:** describe patterns that help answer a clearly stated question.
-- **Classification:** assign observations to predefined categories.
-- **Regression / forecasting:** estimate a numeric value or future quantity.
-- **Clustering:** discover groups without predefined labels.
-- **NLP / computer vision:** extract useful information from text, images, or other media.
+- **Data analysis:** Describe patterns that help answer a clearly stated question.
+- **Classification:** Assign observations to predefined categories.
+- **Regression / forecasting:** Estimate a numeric value or future quantity.
+- **Clustering:** Discover groups without predefined labels.
+- **NLP / computer vision:** Extract useful information from text, images, or other media.
 
 These are examples of possible project types, not required choices.
 
-## Common mistakes
+## Common Mistakes
 
 - Starting with an algorithm before understanding the need.
 - Defining success only as a model metric.
@@ -42,9 +45,15 @@ These are examples of possible project types, not required choices.
 
 ## Deliverable
 
-A project brief or project charter containing the problem, objectives, success criteria, scope, constraints, risks, and initial plan.
+A **project brief or project charter** containing:
 
-## Your turn
+- Problem and project objectives.
+- Success criteria.
+- Project scope and constraints.
+- Assumptions and risks.
+- Initial project plan.
+
+## Your Turn
 
 Copy and complete the [Business Understanding template](template.md). Then try the [example notebook](example.ipynb).
 
