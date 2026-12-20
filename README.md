@@ -5,131 +5,84 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A beginner-friendly, **domain-independent guide** to the Cross-Industry Standard Process for Data Mining (CRISP-DM). It can be adapted to data analysis, data mining, machine learning, NLP, computer vision, clustering, forecasting, and other data projects.
+A beginner-friendly, domain-independent guide to the Cross-Industry Standard Process for Data Mining (CRISP-DM).
 
-This repository combines concise explanations, reusable phase templates, and executable Python notebooks. Examples are illustrative learning exercises; they are not a single end-to-end case study.
+This guide can be applied to different types of data projects, including data analysis, data mining, machine learning, natural language processing (NLP), computer vision, clustering, and forecasting.
 
-## The six phases
-![CRISP-DM Process](assets/images/crisp-dm-process.jpg)
+It combines clear explanations, reusable templates, and practical Python notebooks to help students and beginners understand and apply each phase of the CRISP-DM methodology.
+
+## The CRISP-DM Process
+
+![CRISP-DM Process](assets/images/crisp-dm-process.webp)
+
+CRISP-DM consists of six interconnected phases:
+
 | Phase | Main question | Guide |
 |---|---|---|
-| 1. Business Understanding | Why are we doing this project, and what does success mean? | [README](01_business_understanding/README.md) · [Template](01_business_understanding/template.md) · [Notebook](01_business_understanding/example.ipynb) |
-| 2. Data Understanding | What data is available, and what does it tell us? | [README](02_data_understanding/README.md) · [Template](02_data_understanding/template.md) · [Notebook](02_data_understanding/example.ipynb) |
-| 3. Data Preparation | How should the data be selected, cleaned, and transformed? | [README](03_data_preparation/README.md) · [Template](03_data_preparation/template.md) · [Notebook](03_data_preparation/example.ipynb) |
-| 4. Modeling | Which analytical techniques are suitable? | [README](04_modeling/README.md) · [Template](04_modeling/template.md) · [Notebook](04_modeling/example.ipynb) |
-| 5. Evaluation | Do the results meet the project objectives? | [README](05_evaluation/README.md) · [Template](05_evaluation/template.md) · [Notebook](05_evaluation/example.ipynb) |
-| 6. Deployment | How will the results be delivered, used, and maintained? | [README](06_deployment/README.md) · [Template](06_deployment/template.md) · [Notebook](06_deployment/example.ipynb) |
+| **1. Business Understanding** | What is the objective of the project? | [Guide](01_business_understanding/README.md) · [Template](01_business_understanding/template.md) · [Notebook](01_business_understanding/example.ipynb) |
+| **2. Data Understanding** | What data is available, and what can we learn from it? | [Guide](02_data_understanding/README.md) · [Template](02_data_understanding/template.md) · [Notebook](02_data_understanding/example.ipynb) |
+| **3. Data Preparation** | How can the data be cleaned and prepared? | [Guide](03_data_preparation/README.md) · [Template](03_data_preparation/template.md) · [Notebook](03_data_preparation/example.ipynb) |
+| **4. Modeling** | Which techniques are appropriate for the project? | [Guide](04_modeling/README.md) · [Template](04_modeling/template.md) · [Notebook](04_modeling/example.ipynb) |
+| **5. Evaluation** | Do the results meet the project objectives? | [Guide](05_evaluation/README.md) · [Template](05_evaluation/template.md) · [Notebook](05_evaluation/example.ipynb) |
+| **6. Deployment** | How can the results be delivered and maintained? | [Guide](06_deployment/README.md) · [Template](06_deployment/template.md) · [Notebook](06_deployment/example.ipynb) |
+
 
 ## How to use this guide
 
-1. Read the main README for an overview.
-2. Follow the six phases in order, while remembering that CRISP-DM is iterative.
-3. Read the phase README for its purpose, activities, common pitfalls, and deliverables.
-4. Copy the phase `template.md` into your own project and fill it in.
-5. Run the corresponding notebook to explore a small, generic Python example.
-6. Adapt the activities and tools to your own project. Not every technique is required for every project.
+For each CRISP-DM phase:
+1. Read the phase guide to understand its objectives and activities.
+2. Use the corresponding template to organize your own project.
+3. Explore the Jupyter notebook to understand the practical concepts.
+4. Adapt the examples and recommendations to your project's needs.
 
-## Important: CRISP-DM is iterative
+The templates are reusable and can be adapted to different industries and project types.
 
-The six phases are not a one-way checklist. Findings during data understanding, preparation, modeling, evaluation, or deployment may require revisiting earlier decisions. Deployment is also not necessarily a machine-learning API: a report, dashboard, dataset, workflow, or application may be the appropriate deliverable.
+## An Iterative Methodology
 
-## Repository structure
+CRISP-DM is not a strictly linear process. The six phases are interconnected, and project teams may return to earlier phases when new information or challenges arise.
 
-```text
-crisp-dm-guide/
-├── 01_business_understanding/
-│   ├── README.md
-│   ├── template.md
-│   └── example.ipynb
-├── 02_data_understanding/
-│   ├── README.md
-│   ├── template.md
-│   └── example.ipynb
-├── 03_data_preparation/
-│   ├── README.md
-│   ├── template.md
-│   └── example.ipynb
-├── 04_modeling/
-│   ├── README.md
-│   ├── template.md
-│   └── example.ipynb
-├── 05_evaluation/
-│   ├── README.md
-│   ├── template.md
-│   └── example.ipynb
-├── 06_deployment/
-│   ├── README.md
-│   ├── template.md
-│   └── example.ipynb
-├── assets/
-├── requirements.txt
-├── .gitignore
-├── CONTRIBUTING.md
-└── LICENSE
-```
+For example, data exploration may reveal that additional data is needed, while evaluation may show that the modeling approach should be improved.
 
-## Getting started
+Deployment does not necessarily mean creating a machine learning API. Depending on the project, the final deliverable may be a report, dashboard, dataset, workflow, or application.
 
-### Requirements
+## Running the Notebooks
 
-- Python 3.10 or later
-- pip
-- Jupyter Notebook or JupyterLab
+The practical examples are provided as Jupyter notebooks (`.ipynb`).
 
-### Setup
+To run them locally, install Python 3.10 or later and the project dependencies:
 
 ```bash
-git clone https://github.com/hendhamdi/CRISP_DM_Guide.git
-cd CRISP_DM_Guide
-
-python -m venv .venv
-```
-
-Activate the environment:
-
-**Windows (PowerShell):**
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-**Windows (Command Prompt):**
-```bat
-.venv\Scripts\activate.bat
-```
-
-**macOS / Linux:**
-```bash
-source .venv/bin/activate
-```
-
-Install the dependencies and launch Jupyter:
-
-```bash
-python -m pip install --upgrade pip
 pip install -r requirements.txt
 jupyter lab
 ```
 
-Open any `example.ipynb` notebook and run its cells from top to bottom.
+Then open the notebook corresponding to the phase you want to explore.
 
-## Learning objectives
+## Learning Objectives
 
-After using this guide, learners should be able to:
+By using this guide, learners will be able to:
 
-- Explain the purpose of each CRISP-DM phase.
-- Translate a practical need into clear project and data objectives.
-- Explore data sources and assess data quality.
-- Prepare data in a documented and reproducible way.
-- Select and apply techniques appropriate to a project.
-- Evaluate technical results and practical value.
-- Plan delivery, monitoring, maintenance, and future iterations.
+- Understand the purpose of each CRISP-DM phase.
+- Define clear business and data objectives.
+- Explore data sources and identify data quality issues.
+- Prepare and transform data in a structured way.
+- Understand how analytical and machine learning techniques are selected.
+- Evaluate results against project objectives.
+- Plan the delivery and maintenance of project results.
 
 ## Contributing
 
-Suggestions, corrections, examples, and translations are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+Suggestions, corrections, examples, and translations are welcome.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting an issue or pull request.
 
 ## License
 
+This project is distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+**Learning note:** This repository is an educational guide to CRISP-DM. It is not an official certification or a substitute for project-specific standards and governance.
 This project is distributed under the MIT License. See [LICENSE](LICENSE).
 
 ---
