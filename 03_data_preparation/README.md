@@ -1,46 +1,52 @@
+
 # Phase 3: Data Preparation
 
-**Goal:** Select, clean, integrate, and transform data into a form suitable for the planned analysis or modeling.
+**Goal:** Select, clean, integrate, and transform data into a suitable format for analysis or modeling.
 
 ## In simple words
 
-Raw data is rarely ready to use. Preparation makes it consistent and fit for the task. The required operations depend on the data and the project objective.
+Raw data is rarely ready to use. Data preparation makes it more consistent, organized, and suitable for the project's objectives.
+
+The required operations depend on the data type, its quality, and the intended analysis.
+
+![Data Preparation - CRISP-DM Phase 3](../assets/images/data-preparation.png)
 
 ## What to do
 
 - Select relevant records, files, fields, or variables.
-- Integrate data from multiple sources when needed.
-- Correct invalid values, resolve duplicates, and handle missing data appropriately.
-- Standardize formats, types, units, and labels.
-- Transform data or create useful features when justified.
-- Split data into training, validation, and test sets when predictive modeling requires it.
-- Record every important decision so the process can be reproduced.
+- Integrate data from multiple sources when necessary.
+- Handle missing values, duplicates, and invalid information.
+- Standardize formats, data types, units, and labels.
+- Transform data and create useful features when justified.
+- Organize data into training, validation, and test sets when predictive modeling requires it.
+- Document preparation decisions to make the process reproducible.
 
 ## Questions to ask
 
-- Which data is relevant to the objective?
+- Which data is relevant to the project objectives?
 - How should missing, invalid, or duplicate information be handled?
-- Are transformations appropriate for the data type?
+- Which transformations are appropriate for the data?
 - Could a preparation step introduce bias or data leakage?
-- Can another person reproduce the prepared data?
+- Can another person reproduce the preparation process?
 
 ## Examples across project types
 
-- **Tabular data:** type conversion, missing-value handling, encoding, scaling.
-- **Text data:** normalization, tokenization, and removal of unwanted artifacts where appropriate.
-- **Image data:** resizing, format checks, and carefully selected augmentation.
-- **Time series:** timestamp parsing, resampling, and chronological splitting.
+- **Tabular data:** handle missing values, encode categories, and scale numerical variables.
+- **Text data:** normalize text, tokenize words, and remove unwanted artifacts when appropriate.
+- **Image data:** resize images, check formats, and apply suitable augmentation.
+- **Time series:** parse timestamps, resample observations, and preserve chronological order when splitting data.
 
 ## Common mistakes
 
 - Applying transformations without understanding their impact.
 - Fitting preprocessing steps on test data.
-- Removing records without documenting why.
-- Using the same preparation pipeline for every type of project.
+- Removing records without documenting the reasons.
+- Applying the same preparation pipeline to every project.
+- Losing the original data or failing to document changes.
 
 ## Deliverable
 
-A prepared dataset or collection, together with reproducible preparation steps and documentation.
+A prepared dataset or collection, together with documented and reproducible preparation steps.
 
 ## Your turn
 
