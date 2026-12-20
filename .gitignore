@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -6,13 +7,20 @@ __pycache__/
 .venv/
 venv/
 env/
+ENV/
 
 # Jupyter
 .ipynb_checkpoints/
+.jupyter/
 
-# IDEs and operating systems
+# IDEs and editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# Operating systems
 .DS_Store
 Thumbs.db
 
@@ -23,8 +31,14 @@ artifacts/
 *.joblib
 *.pkl
 
-# Secrets
+# Logs and temporary files
+*.log
+*.tmp
+
+# Secrets and environment variables
 .env
 .env.*
 !.env.example
+
+# History files
 .history/
