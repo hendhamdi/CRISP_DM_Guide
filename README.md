@@ -13,7 +13,7 @@ It combines clear explanations, reusable templates, and practical Python noteboo
 
 ## The CRISP-DM Process
 
-![CRISP-DM Process](assets/images/crisp-dm-process.webp)
+![CRISP-DM Process](assets/images/crisp-dm-process.jpg)
 
 CRISP-DM consists of six interconnected phases:
 
