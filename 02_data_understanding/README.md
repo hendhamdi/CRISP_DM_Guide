@@ -1,47 +1,72 @@
+
 # Phase 2: Data Understanding
 
-**Goal:** Identify available data, understand its structure and meaning, and assess its quality and relevance.
+**Goal:** Identify the available data, understand its structure and meaning, and assess its quality, relevance, and limitations.
 
-## In simple words
+![Data Understanding - CRISP-DM Phase 2](../assets/images/data-understanding.png)
 
-Explore the data before changing it. Learn where it came from, what each record represents, what the fields mean, and what limitations may affect the project.
+## In Simple Words
 
-## What to do
+Before modifying or preparing the data, take time to explore it. Understand where it comes from, what each record represents, what the fields mean, and whether the data is suitable for the project objectives.
 
-- Identify data sources, owners, access conditions, and usage permissions.
-- Collect or access an initial sample of the data.
-- Describe the structure, format, dimensions, fields, and units.
-- Explore distributions, relationships, patterns, and unusual observations.
-- Assess missing values, duplicates, validity, consistency, coverage, and possible bias.
-- Check whether the available data can support the objectives.
+The purpose of this phase is to discover what the data can tell you and identify issues that may affect the project.
 
-## Questions to ask
+## What to Do
+
+- Identify available data sources, owners, access conditions, and usage permissions.
+- Collect or access an initial dataset or representative sample.
+- Describe the data structure, format, dimensions, fields, and units.
+- Examine data types, distributions, patterns, and relationships.
+- Assess missing values, duplicates, validity, consistency, and unusual observations.
+- Consider data coverage, representativeness, and potential bias.
+- Determine whether the available data can support the project objectives.
+- Document findings and identify additional data needs.
+
+## Questions to Ask
 
 - What does one row, file, image, or observation represent?
-- How was the data collected?
-- Are the fields and units understood?
-- Is the data complete, current, representative, and legally usable?
+- Where does the data come from, and how was it collected?
+- Are the fields, categories, and units understood?
+- Is the data complete, relevant, current, and representative?
+- Are there missing values, duplicates, or unusual observations?
+- Are there permissions or privacy restrictions?
 - What important information is missing?
 
-## Examples across project types
+## Examples Across Project Types
 
-- **Tabular data:** inspect columns, types, summary statistics, and distributions.
-- **Text data:** inspect language, length, encoding, and sample documents.
-- **Image data:** inspect image dimensions, formats, labels, and class coverage.
-- **Time series:** inspect timestamps, frequency, gaps, and seasonal patterns.
+- **Tabular data:** Inspect columns, data types, summary statistics, and distributions.
+- **Text data:** Examine language, document length, encoding, and sample documents.
+- **Image data:** Inspect image dimensions, formats, labels, and class distribution.
+- **Time series:** Examine timestamps, frequency, missing periods, and possible trends or seasonal patterns.
 
-## Common mistakes
+These examples illustrate different ways to explore data. The appropriate checks depend on the project.
 
-- Assuming that data is reliable because it is available.
-- Ignoring data provenance, permissions, or privacy.
-- Treating missing values or unusual observations without investigation.
+## Common Mistakes
+
+- Assuming that available data is automatically reliable.
+- Ignoring data sources, permissions, or privacy restrictions.
+- Changing or removing data before understanding the issues.
 - Drawing conclusions from a small or biased sample.
+- Confusing correlation with causation.
+- Ignoring whether the data is relevant to the project objectives.
 
 ## Deliverable
 
-A data description and exploration report, including sources, quality findings, limitations, and recommendations for further data collection.
+A **Data Understanding Report** documenting:
 
-## Your turn
+- Data sources and collection methods.
+- Dataset structure and characteristics.
+- Initial exploration findings.
+- Data quality issues and limitations.
+- Relevance to project objectives.
+- Recommendations for further data collection.
+
+## Learning Resources
+
+- **Project Template:** Use `template.md` to document data sources, characteristics, exploration findings, and quality issues.
+- **Practical Notebook:** Use `example.ipynb` to explore a small dataset with Python and pandas.
+
+## Your Turn
 
 Copy and complete the [Data Understanding template](template.md). Then try the [example notebook](example.ipynb).
 
