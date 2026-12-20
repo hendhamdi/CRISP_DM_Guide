@@ -1,21 +1,22 @@
+
 # Data Preparation – Project Template
 
 Use this template to document how the available data is selected, cleaned, transformed, and organized for the analysis or modeling activities.
 
-The exact preparation steps depend on the data type and project objective. Do not apply every operation automatically.
+The exact preparation steps depend on the data type and project objectives. Do not apply every operation automatically.
 
-## 1. Data selected
+## 1. Data Selection
 
 - **Source datasets / files:** [List selected sources]
 - **Selection criteria:** [Explain why this data was selected]
 - **Excluded data:** [Describe exclusions and reasons]
 - **Final data scope:** [Describe the resulting dataset or collection]
 
-## 2. Data integration
+## 2. Data Integration
 
 [Describe how data from different sources is combined, aligned, or linked, if applicable.]
 
-## 3. Data cleaning
+## 3. Data Cleaning
 
 | Issue identified | Preparation action | Reason | Result / verification |
 |---|---|---|---|
@@ -23,7 +24,7 @@ The exact preparation steps depend on the data type and project objective. Do no
 
 Document any records or information removed and justify the decision.
 
-## 4. Data transformation
+## 4. Data Transformation
 
 Describe relevant transformations, such as:
 
@@ -34,19 +35,20 @@ Describe relevant transformations, such as:
 - Image or signal transformations.
 - Aggregation or restructuring.
 
-**Transformations applied:**  
+**Transformations applied:**
+
 [Describe the operations and their reasons.]
 
-## 5. Feature or attribute preparation
+## 5. Feature or Attribute Preparation
 
 - **Selected attributes:** [List and explain]
 - **Removed attributes:** [List and explain]
 - **New attributes / features:** [Describe how they were created]
 - **Selection method:** [Explain, if applicable]
 
-For projects that do not use features or predictive models, describe the equivalent preparation of the data elements.
+For projects that do not use predictive features, describe the equivalent preparation of the data elements.
 
-## 6. Data partitioning
+## 6. Data Partitioning
 
 Complete this section only when the project requires separate datasets for training, validation, and testing.
 
@@ -64,8 +66,9 @@ For non-modeling projects, explain how the data was organized for analysis inste
 - **Libraries and versions:** [List]
 - **Random seed:** [If applicable]
 - **Preparation decisions recorded:** [Yes / No and details]
+- **Original data preserved:** [Yes / No and details]
 
-## 8. Data Preparation review
+## 8. Data Preparation Review
 
 - [ ] Selected data is relevant to the project objectives.
 - [ ] Integration steps are documented, if applicable.
@@ -73,9 +76,10 @@ For non-modeling projects, explain how the data was organized for analysis inste
 - [ ] Transformations are documented and verified.
 - [ ] Feature or attribute preparation is explained.
 - [ ] Data partitions are appropriate, if applicable.
+- [ ] Data leakage has been considered.
 - [ ] The prepared data is ready for the next activity.
 
-## 9. Remaining issues and next steps
+## 9. Remaining Issues and Next Steps
 
 [Document unresolved issues and explain whether another iteration is needed.]
 
