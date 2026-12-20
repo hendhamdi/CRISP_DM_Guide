@@ -10,7 +10,7 @@ A beginner-friendly, **domain-independent guide** to the Cross-Industry Standard
 This repository combines concise explanations, reusable phase templates, and executable Python notebooks. Examples are illustrative learning exercises; they are not a single end-to-end case study.
 
 ## The six phases
-![CRISP-DM Process](assets/crisp-dm-process.webp)
+![CRISP-DM Process](assets/images/crisp-dm-process.jpg)
 | Phase | Main question | Guide |
 |---|---|---|
 | 1. Business Understanding | Why are we doing this project, and what does success mean? | [README](01_business_understanding/README.md) · [Template](01_business_understanding/template.md) · [Notebook](01_business_understanding/example.ipynb) |
