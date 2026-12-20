@@ -53,6 +53,11 @@ A **project brief or project charter** containing:
 - Assumptions and risks.
 - Initial project plan.
 
+## Learning Resources
+
+- **Project Template:** Use `template.md` to document your project objectives, stakeholders, scope, constraints, and success criteria.
+- **Practical Notebook:** Use `example.ipynb` to complete a short Python-based planning exercise and review your project brief.
+  
 ## Your Turn
 
 Copy and complete the [Business Understanding template](template.md). Then try the [example notebook](example.ipynb).
